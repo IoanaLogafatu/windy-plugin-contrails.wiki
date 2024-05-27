@@ -1,1 +1,5 @@
-Welcome to the windy-plugin-contrails wiki!
+# The Windy contrail predictor plugin.
+
+## Index
+
+1. Limitations
