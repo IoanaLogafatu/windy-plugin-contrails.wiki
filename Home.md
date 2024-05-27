@@ -2,4 +2,4 @@
 
 ## Index
 
-1. Limitations
+1. [Limitations](./limitations)
