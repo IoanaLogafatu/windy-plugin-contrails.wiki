@@ -6,7 +6,7 @@ For example, if we see an aircraft on a tracker flying at 23,000ft (FL230), we w
 
 The first four columns give us the altitude, followed by the air pressure, temperature and relative humidity at that altitude. The remaining three columns are the Appleman criteria. The middle figure, -45C, is the important one for the moment, this is the cutoff point. Contrails will form if the air is colder, and will not form if the air is warmer. 
 
-![image](https://github.com/IoanaLogafatu/windy-plugin-contrails/assets/167653360/54059069-bb70-4592-9a35-5a98524e9d48)
+![image](https://github.com/IoanaLogafatu/windy-plugin-contrails/assets/167653360/ec7325b2-b219-40d4-b049-1c5b7c6849bb)
 
 In our example, the air surrounding the aircraft is at -31C, 14C warmer than the cut off point so contrails will not form.  
 
