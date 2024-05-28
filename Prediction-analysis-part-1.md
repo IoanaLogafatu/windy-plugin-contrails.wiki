@@ -8,4 +8,14 @@ The first four columns show the forecast data and what would be measured outside
 
 The figure of -46°C is the cut-off for contrail formation. If the actual temperature is colder than -46°C, contrails will form. If the temperature is warmer, no contrails will form.
 
+![A26000](https://github.com/IoanaLogafatu/windy-plugin-contrails/assets/167653360/1e18555b-03f1-4c6c-997a-22b50ffd73d1)
 
+The outside temperature was -32C, so the conditions were too warm for contrail formation.
+
+![39000](https://github.com/IoanaLogafatu/windy-plugin-contrails/assets/167653360/ae7e96b3-1ea9-4413-9657-8c26fc2ff932)
+
+If we examine a second flight at an altitude of 39,000ft, we can see the Appleman cut-off at -52C. 
+
+![A39000](https://github.com/IoanaLogafatu/windy-plugin-contrails/assets/167653360/c7cb7c16-09ac-4223-8f56-eaab17cbf165)
+
+This time, the outside temperature is colder than the Appleman cutoff, so contrails will form.
