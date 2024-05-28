@@ -10,7 +10,7 @@ The first four columns give us the altitude, followed by the air pressure, tempe
 
 In our example, the air surrounding the aircraft is at -31C, 14C warmer than the cut off point so contrails will not form.  
 
-Note that the above diagram is specifically created for contrail formation at a pressure of 411hPa and a relative humidity of 28%. On the next page we will look at how moisture in the air affects the formation.
+Note that the above diagram is specifically created for a pressure of 411hPa and a relative humidity of 28%. On the next page we will look at how moisture in the air affects the formation.
 
 
 
