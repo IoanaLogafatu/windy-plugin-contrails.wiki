@@ -1,18 +1,11 @@
-In simple terms, given the pressure and temperature of the air outside an aircraft, it can be determined whether a contrail will be formed. The amount of moisture in the air also plays a part, which will be covered on the next page.
+In simple terms, the pressure and temperature of the air outside an aircraft determine whether a contrail will form. The amount of moisture in the air also plays a part, and this will be covered shortly.
 
-For example, if we see an aircraft on a tracker flying at 23,000ft (FL230), we would click on the map where it is currently flying and find the relevant line in the first table. 
+The second table provides atmospheric conditions at vertical intervals of 1,000ft, ranging from 20,000ft to 45,000ft. Let's focus on an altitude of 26,000ft, a typical flight level for airliners as seen on flight trackers.
 
-`23000ft   411hPa   -31C   28%    -46C -45C -36C`
+![Flight level FL260](https://github.com/IoanaLogafatu/windy-plugin-contrails/assets/167653360/a7ea5c08-a5a9-49c4-98b1-19fad3e45460)
 
-The first four columns give us the altitude, followed by the air pressure, temperature and relative humidity at that altitude. The remaining three columns are the Appleman criteria. The middle figure, -45C, is the important one for the moment, this is the cutoff point. Contrails will form if the air is colder, and will not form if the air is warmer. 
+The first four columns show the forecast data and what would be measured outside the aircraft: altitude, air pressure, temperature, and relative humidity. The remaining columns are calculated from these figures using the Appleman Chart for Contrail Formation. We will cover the Appleman Chart in detail later, but the middle column is the important one for now.
 
-![image](https://github.com/IoanaLogafatu/windy-plugin-contrails/assets/167653360/ec7325b2-b219-40d4-b049-1c5b7c6849bb)
-
-In our example, the air surrounding the aircraft is at -31C, 14C warmer than the cut off point so contrails will not form.  
-
-Note that the above diagram is specifically created for a pressure of 411hPa and a relative humidity of 28%. On the next page we will look at how moisture in the air affects the formation.
-
-
-
+The figure of -46°C is the cut-off for contrail formation. If the actual temperature is colder than -46°C, contrails will form. If the temperature is warmer, no contrails will form.
 
 
