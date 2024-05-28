@@ -2,7 +2,7 @@ In simple terms, given the pressure and temperature of the air outside an aircra
 
 For example, if we see an aircraft on a tracker flying at 23,000ft (FL230), we would click on the map where it is currently flying and find the relevant line in the first table. 
 
-`**23000ft   411hPa   -31C   28%    -46C -45C -36C**`
+`23000ft   411hPa   -31C   28%    -46C -45C -36C`
 
 The first four columns give us the altitude, followed by the air pressure, temperature and relative humidity at that altitude. The remaining three columns are the Appleman criteria. The middle figure, -45C, is the important one for the moment, this is the cutoff point. Contrails will form if the air is colder, and will not form if the air is warmer. 
 
