@@ -1,4 +1,4 @@
-In simple terms, the pressure and temperature of the air outside an aircraft determine whether a contrail will form. The amount of moisture in the air also plays a part, and this will be covered shortly.
+In simple terms, the pressure and temperature of the air outside an aircraft determine whether a contrail will form. The amount of moisture in the air also plays a part, which will be covered shortly.
 
 The second table provides atmospheric conditions at vertical intervals of 1,000ft, ranging from 20,000ft to 45,000ft. Let's focus on an altitude of 26,000ft, a typical flight level for airliners as seen on flight trackers.
 
@@ -19,3 +19,4 @@ If we examine a second flight at an altitude of 39,000ft, we can see the Applema
 This time, the outside temperature, -56C,  is colder than the Appleman cutoff, so contrails will form.
 ![A39000](https://github.com/IoanaLogafatu/windy-plugin-contrails/assets/167653360/c7cb7c16-09ac-4223-8f56-eaab17cbf165)
 
+Using the Appleman Chart, we can determine if a contrail will form based on the temperature, pressure, and humidity at a given flight level. Flight level pressure varies with weather conditions, making the Appleman cut-off point a complex relationship between these factors. We will explore the full vertical range in detail on the next page.
