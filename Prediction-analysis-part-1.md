@@ -1,4 +1,4 @@
-The plugin's prediction of a contrail is based on the Appleman chart. In simple terms, given the pressure and temperature of the air outside an aircraft, it can be determined whether a contrail will be formed. The amount of moisture in the air also plays a part, which will be covered on the next page.
+In simple terms, given the pressure and temperature of the air outside an aircraft, it can be determined whether a contrail will be formed. The amount of moisture in the air also plays a part, which will be covered on the next page.
 
 For example, if we see an aircraft on a tracker flying at 23,000ft (FL230), we would click on the map where it is currently flying and find the relevant line in the first table. 
 
