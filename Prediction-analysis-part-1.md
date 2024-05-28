@@ -16,6 +16,6 @@ If we examine a second flight at an altitude of 39,000ft, we can see the Applema
 
 ![39000](https://github.com/IoanaLogafatu/windy-plugin-contrails/assets/167653360/ae7e96b3-1ea9-4413-9657-8c26fc2ff932)
 
+This time, the outside temperature, -56C,  is colder than the Appleman cutoff, so contrails will form.
 ![A39000](https://github.com/IoanaLogafatu/windy-plugin-contrails/assets/167653360/c7cb7c16-09ac-4223-8f56-eaab17cbf165)
 
-This time, the outside temperature is colder than the Appleman cutoff, so contrails will form.
